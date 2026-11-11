@@ -87,3 +87,12 @@ for(let i  = 1; i<101; i++){
 }
  */
 
+/* function getScore(...scores){
+    scores.forEach(function(val){
+        total  = totall + val;
+
+    });
+    return total;
+}
+getScore(10,12,14,18); */
+
