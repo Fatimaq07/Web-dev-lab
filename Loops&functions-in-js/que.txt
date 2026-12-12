@@ -1,0 +1,5 @@
+Print only first 3 odd numbers from 1 to 20 use loop. stop with break after 3 odd prints.
+
+Ask user 5 numbers. Count how many are positive use loop + condition + counter.
+
+ATM Simulator - allow 3 withdrawls start with $1000 balance. ask withdrawal amount 3 times. if enough balance - deduct else -print "Insufficient balance"
