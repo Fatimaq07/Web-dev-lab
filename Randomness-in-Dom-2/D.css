@@ -1,0 +1,30 @@
+body{
+    background-color: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-direction: column;
+    margin-top: 300px;
+
+}
+
+#box{
+    height:200px;
+    width: 200px;
+    background-color :rgb(153, 24, 153);
+    border: 2px solid white;
+}
+
+button{
+    padding: 10px 20px;
+    background-color: crimson;
+    border: none;
+    border-radius: 5px;
+
+}
+
+button:active{
+    scale: 0.95;
+    background-color: cadetblue;
+}
