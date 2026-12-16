@@ -1,0 +1,14 @@
+4 Pillars of Dom 
+1. Selection
+    - querySelector
+    -getElementById
+    -querySelectorAll
+
+2. changing HTML
+   - textContent
+   - innerHTML
+3. Changing CSS
+4. Event Listeners
+
+Task- 
+Make a counter
