@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+
+main{
+    color: white;
+
+}
+
+button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    margin: 200px;
+    gap:50%;
+    cursor: pointer;
+    
+
+}
+
+button:active:hover{
+    transition: scale(0.14);
+    color: red;
+}
